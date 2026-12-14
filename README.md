@@ -19,4 +19,4 @@ Telco Customer Churn (Kaggle): https://www.kaggle.com/datasets/blastchar/telco-c
 - requirements.txt: libraries used
 
 ## Result
-Best model: Random Forest with SMOTE (test F1 0.634, recall 0.767, ROC-AUC 0.844)
+Best model: Random Forest with SMOTE (test F1 0.631, recall 0.765, ROC-AUC 0.844)
